@@ -1,30 +1,33 @@
-# Welcome to SpendLess Daw !
+# SpendLess DAW releases
 
-**SpendLess Daw is a project manager designed to manage your DAW project files**.
-It interacts with project files, reads and writes information inside them to retrieve, for example, the BPM, the title, the working time, the creation date, the VSTs used, and detects the samples used to move them to a folder dedicated to your project.
+SpendLess is a free FL Studio project organizer for Windows and Mac. Search your library by tempo, listen to audio previews you attach and keep track of your project files and samples. No account is required.
 
-> ⚠ SpendLess Daw currently only supports FL Studio. Support for other DAWs will be coming very soon, especially for Ableton (stay tuned!)
+**[Download SpendLess for Windows or macOS](https://spendlessdaw.app/download)** · [Installation](https://docs.spendlessdaw.app/en/installation) · [Release notes](https://spendlessdaw.app/changelog)
 
-It has an **icon/color pair system** helping you visually recognize your projects effortlessly.
-You can also add **custom covers** and an **audio preview** that will allow you to listen to what is in your project thanks to the **Preview Player** present in the application.
+## Choose a version
 
-It also has many other features such as an **archive system, export, soft backup**, etc.
+| Your projects | Where to start |
+| --- | --- |
+| FL Studio projects (`.flp`) | [Stable release](https://spendlessdaw.app/download) for everyday use. You need FL Studio to edit the music. |
+| Ableton Live sets (`.als`) | [Public beta and test steps](https://spendlessdaw.app/ableton-live). Back up your sets and samples independently and test on copies. Some sample references may still point outside the project folder. |
 
-All these features help you organize yourself better without needing a complex manual organization and help you distinguish your projects from each other much more easily.
+The Windows installer ends in `.exe`. The universal Mac installer ends in `.dmg` and supports Intel and Apple silicon on macOS 13 or later. Find the file sizes and available GitHub SHA-256 digests on the download pages. Check the [update instructions](https://docs.spendlessdaw.app/en/updates) before switching channels.
 
-Finally, **this application is free and will remain so**. It is not excluded that in the future SpendLess could have a premium plan if expensive features are implemented.
+## Find a project again
 
-However, the future potential premium plans will only concern these expensive features and nothing else.
-This means that **no feature added for free will become paid**, if a feature is released for free, it will remain so.
+- [Organize FL Studio projects and samples](https://spendlessdaw.app/guides/organize-fl-studio-projects)
+- [Find FL Studio backups on Windows or Mac](https://spendlessdaw.app/guides/fl-studio-projects-and-backups-location)
+- [Make an audio preview for your library](https://spendlessdaw.app/guides/preview-fl-studio-projects)
+- [Send a project with its samples](https://spendlessdaw.app/guides/share-fl-studio-project-with-samples)
 
-The music world is already quite expensive, and we do not wish to contribute to that.
+## Téléchargement et guides en français
 
-# About SpendLess
+[Télécharger la version stable pour Windows ou Mac](https://spendlessdaw.app/fr/telecharger) · [Installer SpendLess](https://docs.spendlessdaw.app/fr/installation) · [Guides FL Studio](https://spendlessdaw.app/fr/guides)
 
-Website: https://spendlessdaw.app
+Pour essayer des sets Ableton Live, consultez le [guide de la bêta publique](https://spendlessdaw.app/fr/ableton-live). Gardez une sauvegarde indépendante de vos sets et de vos samples. Faites vos essais sur des copies.
 
-Twitter: @spendlessdaw
+## Our commitment
 
-Instagram: @spendlessdaw
+SpendLess is free and will remain free. Features released for free will stay free. A future premium plan, if introduced, would cover only new features with high running costs.
 
-TikTok: @spendlessdaw
+[Website](https://spendlessdaw.app/) · [All releases](https://github.com/SpendLessDaw/spendless-releases/releases) · [YouTube](https://www.youtube.com/@SpendLessDaw) · [X](https://x.com/SpendLessDaw) · [Instagram](https://www.instagram.com/spendlessdaw/) · TikTok @spendlessdaw
